@@ -1,0 +1,3 @@
+- [ ] `ssh-keyman sync` sync local and remote keyrings
+- [ ] `ssh-keyman revoke` remove an authorized_key from one or more remote keyrings
+  - [ ] Warn before revoking the only login key.
